@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T08:49:45-06:00",
+ "generado": "2026-12-10T09:23:45-06:00",
  "fuentes": [
   {
    "id": "bccr_tipo_cambio",
@@ -17,6 +17,15 @@
    "tema": "empleo",
    "pais": "Costa Rica",
    "rank": 6,
+   "estado": "ok"
+  },
+  {
+   "id": "cence_sen",
+   "archivo": "cence_sen.json",
+   "titulo": "Demanda y generación eléctrica diaria",
+   "tema": "servicios",
+   "pais": "Costa Rica",
+   "rank": 16,
    "estado": "ok"
   },
   {
@@ -104,13 +113,13 @@
    "rank": 7,
    "titulo": "Remates judiciales (inmuebles y vehículos)",
    "institucion": "Poder Judicial · Boletín Judicial",
-   "motivo": "Texto en Nexus PJ sin API ni descarga masiva; hay que leer el boletín diario y separar cada edicto."
+   "motivo": "El Boletín Judicial sólo se consulta en Nexus PJ, que tiene protección contra consultas automáticas."
   },
   {
    "rank": 9,
    "titulo": "Lista mensual de morosos tributarios (Ley 10808)",
    "institucion": "Ministerio de Hacienda",
-   "motivo": "No se encontró aún la publicación oficial de la lista."
+   "motivo": "Hacienda todavía no la ofrece como archivo descargable; sólo hay consulta caso por caso."
   },
   {
    "rank": 10,
@@ -132,22 +141,16 @@
    "motivo": "Consultas web; falta definir qué serie sirve al negocio."
   },
   {
-   "rank": 16,
-   "titulo": "Demanda y generación eléctrica diaria",
-   "institucion": "ICE · CENCE",
-   "motivo": "PDF diario «El Estado del SEN»; requiere extraer la serie de cada PDF."
-  },
-  {
    "rank": 17,
    "titulo": "Decretos, reglamentos y solicitudes de marca",
    "institucion": "Imprenta Nacional · La Gaceta",
-   "motivo": "PDF/HTML diario sin API ni RSS."
+   "motivo": "Se publica a diario, pero los decretos van casi siempre en alcances PDF aparte y todavía no se separan con fiabilidad."
   },
   {
    "rank": 18,
    "titulo": "Quiebras, concursos y sucesorios",
    "institucion": "Poder Judicial · Boletín Judicial",
-   "motivo": "Igual que los remates: texto diario sin estructura."
+   "motivo": "Igual que los remates: sólo en Nexus PJ, con protección contra consultas automáticas."
   },
   {
    "rank": 19,
