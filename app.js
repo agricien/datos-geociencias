@@ -2,8 +2,9 @@
    (contrato en datos_geociencias_fuentes/CONTRATO.md). d3 7.9 (ISC) + Leaflet 1.9.4 (BSD-2). */
 (function () {
   "use strict";
+  const ORDEN_TEMAS = ["compras", "comercio", "construccion", "finanzas", "precios", "empleo", "servicios"];
   const TEMAS = { comercio: "Comercio exterior", compras: "Compras públicas", construccion: "Construcción",
-    precios: "Precios", finanzas: "Finanzas", servicios: "Servicios", empleo: "Empleo", region: "Panamá y El Salvador" };
+    precios: "Precios", finanzas: "Finanzas y crédito", servicios: "Servicios", empleo: "Empleo", region: "Panamá y El Salvador" };
   const FREC = { diaria: 1, semanal: 7, quincenal: 15, mensual: 31, trimestral: 92, anual: 366 };
   const nf = new Intl.NumberFormat("es-CR", { maximumFractionDigits: 2 });
   const nf0 = new Intl.NumberFormat("es-CR", { maximumFractionDigits: 0 });
@@ -365,30 +366,66 @@
     let ind;
     try { ind = await json("datos/indice.json"); } catch (e) { document.getElementById("paneles").append(el("p", { class: "aviso" }, "No se pudo leer el índice de datos.")); return; }
     const fuentes = (await Promise.all(ind.fuentes.map((f) => json("datos/" + f.archivo).catch(() => null)))).filter(Boolean);
-    fuentes.sort((a, b) => (a.estado === "sin_datos") - (b.estado === "sin_datos") || (a.tema === "region") - (b.tema === "region") || (a.rank ?? 99) - (b.rank ?? 99));
+    fuentes.forEach((d) => { d.pais = d.pais || "Costa Rica"; if (d.tema === "region") d.tema = "finanzas"; });
+    fuentes.sort((a, b) => (a.estado === "sin_datos") - (b.estado === "sin_datos") || (a.rank ?? 99) - (b.rank ?? 99));
     const cont = document.getElementById("paneles");
-    fuentes.forEach((d) => cont.append(panel(d)));
+    // un bloque por área temática, en el orden de importancia comercial
+    const temas = ORDEN_TEMAS.filter((t) => fuentes.some((d) => d.tema === t)).concat([...new Set(fuentes.map((d) => d.tema))].filter((t) => !ORDEN_TEMAS.includes(t)));
+    const bloques = {};
+    temas.forEach((t) => {
+      const b = el("div", { class: "bloque", "data-tema": t }, el("h2", { class: "area" }, TEMAS[t] || t));
+      bloques[t] = b; cont.append(b);
+    });
+    fuentes.forEach((d) => bloques[d.tema].append(panel(d)));
+    const paises = ["Costa Rica", "El Salvador", "Panamá"].filter((x) => fuentes.some((d) => d.pais === x));
     // resumen
-    const ok = fuentes.filter((d) => d.estado !== "sin_datos").length;
-    const pend = fuentes.filter((d) => d.proxima_actualizacion && new Date(d.proxima_actualizacion + "T12:00:00") < hoy()).length;
-    const prox = fuentes.map((d) => d.proxima_actualizacion).filter((x) => x && new Date(x + "T12:00:00") >= hoy()).sort()[0];
-    document.getElementById("resumen").append(
-      el("div", { class: "r" }, el("b", {}, String(ok)), el("span", {}, "fuentes con datos de " + fuentes.length)),
-      el("div", { class: "r" }, el("b", {}, fecha(ind.generado).split(" ").slice(0, 3).join(" ")), el("span", {}, "última corrida de descarga")),
-      el("div", { class: "r" }, el("b", {}, prox ? fecha(prox) : "—"), el("span", {}, "próxima publicación esperada")),
-      el("div", { class: "r" }, el("b", {}, String(pend)), el("span", {}, "fuentes con publicación atrasada")));
-    // filtros
-    const temas = [...new Set(fuentes.map((d) => d.tema))];
+    const resumen = document.getElementById("resumen");
+    const pintarResumen = (vis) => {
+      const ok = vis.filter((d) => d.estado !== "sin_datos").length;
+      const pend = vis.filter((d) => d.proxima_actualizacion && new Date(d.proxima_actualizacion + "T12:00:00") < hoy()).length;
+      const prox = vis.map((d) => d.proxima_actualizacion).filter((x) => x && new Date(x + "T12:00:00") >= hoy()).sort()[0];
+      resumen.replaceChildren(
+        el("div", { class: "r" }, el("b", {}, String(ok)), el("span", {}, "fuentes con datos de " + vis.length)),
+        el("div", { class: "r" }, el("b", {}, fecha(ind.generado).split(" ").slice(0, 3).join(" ")), el("span", {}, "última corrida de descarga")),
+        el("div", { class: "r" }, el("b", {}, prox ? fecha(prox) : "—"), el("span", {}, "próxima publicación esperada")),
+        el("div", { class: "r" }, el("b", {}, String(pend)), el("span", {}, "fuentes con publicación atrasada")));
+    };
+    // filtros: país y área temática (se guardan en la dirección: #pais=…&area=…)
     const fil = document.getElementById("filtros");
-    const aplicar = (t) => { fil.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.t === t))); cont.querySelectorAll(".panel").forEach((p) => { p.hidden = t !== "*" && p.dataset.tema !== t; }); mapas.forEach((m) => setTimeout(() => m.invalidateSize(), 50)); };
-    fil.append(el("button", { "data-t": "*", "aria-pressed": "true", onclick: () => aplicar("*") }, "Todo"));
-    temas.forEach((t) => fil.append(el("button", { "data-t": t, "aria-pressed": "false", onclick: () => aplicar(t) }, TEMAS[t] || t)));
+    const estado = { pais: "*", area: "*" };
+    const leerHash = () => { const q = new URLSearchParams(location.hash.slice(1)); estado.pais = q.get("pais") || "*"; estado.area = q.get("area") || "*"; };
+    const fila = (titulo, clave, opciones, nombres) => {
+      const f = el("div", { class: "fila", role: "group", "aria-label": titulo }, el("span", { class: "rot" }, titulo));
+      [["*", clave === "pais" ? "Todos" : "Todas"], ...opciones.map((o) => [o, nombres[o] || o])].forEach(([v, n]) =>
+        f.append(el("button", { "data-k": clave, "data-v": v, onclick: () => { estado[clave] = v; aplicar(true); } }, n)));
+      return f;
+    };
+    const aplicar = (escribir) => {
+      fil.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(estado[b.dataset.k] === b.dataset.v)));
+      const vis = [];
+      cont.querySelectorAll(".panel").forEach((p) => {
+        const d = fuentes.find((x) => x.id === p.id);
+        const ver = (estado.pais === "*" || d.pais === estado.pais) && (estado.area === "*" || d.tema === estado.area);
+        p.hidden = !ver; if (ver) vis.push(d);
+      });
+      cont.querySelectorAll(".bloque").forEach((b) => { b.hidden = !b.querySelector(".panel:not([hidden])"); });
+      // botones sin resultados para la otra dimensión, atenuados
+      fil.querySelectorAll("button[data-k=area]").forEach((b) => { b.disabled = b.dataset.v !== "*" && !fuentes.some((d) => d.tema === b.dataset.v && (estado.pais === "*" || d.pais === estado.pais)); });
+      fil.querySelectorAll("button[data-k=pais]").forEach((b) => { b.disabled = b.dataset.v !== "*" && !fuentes.some((d) => d.pais === b.dataset.v && (estado.area === "*" || d.tema === estado.area)); });
+      document.querySelectorAll("#tPend tbody tr").forEach((tr) => { tr.hidden = estado.pais !== "*" && tr.dataset.pais !== estado.pais; });
+      pintarResumen(vis);
+      if (escribir) history.replaceState(null, "", "#" + new URLSearchParams(Object.entries(estado).filter(([, v]) => v !== "*")).toString());
+      mapas.forEach((m) => setTimeout(() => m.invalidateSize(), 50));
+    };
+    fil.append(fila("País", "pais", paises, {}), fila("Área", "area", temas, TEMAS));
     // pendientes
     if (ind.pendientes && ind.pendientes.length) {
       const tb = document.querySelector("#tPend tbody");
-      ind.pendientes.forEach((p) => tb.append(el("tr", {}, el("td", { class: "n" }, p.rank ?? ""), el("td", {}, p.titulo), el("td", {}, p.institucion), el("td", {}, p.motivo))));
+      ind.pendientes.forEach((p) => tb.append(el("tr", { "data-pais": p.pais || "Costa Rica" }, el("td", { class: "n" }, p.rank ?? ""), el("td", {}, p.pais || "Costa Rica"), el("td", {}, p.titulo), el("td", {}, p.institucion), el("td", {}, p.motivo))));
       document.getElementById("pendientes").hidden = false;
     }
+    leerHash(); aplicar(false);
+    addEventListener("hashchange", () => { leerHash(); aplicar(false); });
     document.getElementById("generado").textContent = "Generado: " + fecha(ind.generado) + ". Las descargas se repiten a diario; cada panel guarda su propia fecha.";
   }
   document.addEventListener("DOMContentLoaded", iniciar);

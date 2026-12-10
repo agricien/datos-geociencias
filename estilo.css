@@ -25,7 +25,7 @@ a{color:var(--acento)}
 .resumen .r{background:var(--sup);border:1px solid var(--borde);border-radius:12px;padding:10px 14px}
 .resumen .r b{display:block;font-size:26px;line-height:1.2}
 .resumen .r span{color:var(--suave);font-size:13px}
-.filtros{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px;position:sticky;top:0;background:var(--fondo);padding:8px 0;z-index:500}
+.filtros{display:flex;flex-direction:column;gap:6px;margin:0 0 18px;position:sticky;top:0;background:var(--fondo);padding:8px 0;z-index:500}
 .filtros button{font:inherit;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--borde);background:var(--sup);color:var(--texto);cursor:pointer}
 .filtros button[aria-pressed=true]{background:var(--acento);color:#fff;border-color:var(--acento)}
 .panel{background:var(--sup);border:1px solid var(--borde);border-radius:14px;padding:16px 18px 18px;margin:0 0 20px;border-top:4px solid var(--acento)}
@@ -76,3 +76,8 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 @media (max-width:600px){.mapa{height:360px}.panel{padding:12px}}
 @media print{.filtros,.tabs{display:none}.panel{break-inside:avoid}}
 .leyenda i.sd{background:repeating-linear-gradient(45deg,var(--vacio) 0 2px,transparent 2px 5px)!important;border:1px solid var(--vacio)}
+.filtros .fila{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.filtros .rot{font-size:13px;font-weight:700;color:var(--suave);min-width:42px}
+.filtros button:disabled{opacity:.4;cursor:default}
+h2.area{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--acento);margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--acento)}
+.bloque:first-child h2.area{margin-top:6px}

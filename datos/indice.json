@@ -1,11 +1,12 @@
 {
- "generado": "2026-12-10T00:16:55-06:00",
+ "generado": "2026-12-10T00:40:03-06:00",
  "fuentes": [
   {
    "id": "bccr_tipo_cambio",
    "archivo": "bccr_tipo_cambio.json",
    "titulo": "Tipo de cambio de referencia del dólar (BCCR)",
    "tema": "finanzas",
+   "pais": "Costa Rica",
    "rank": null,
    "estado": "parcial"
   },
@@ -14,6 +15,7 @@
    "archivo": "ccss_patronos.json",
    "titulo": "Patronos, trabajadores asegurados y salarios (CCSS)",
    "tema": "empleo",
+   "pais": "Costa Rica",
    "rank": 6,
    "estado": "ok"
   },
@@ -22,6 +24,7 @@
    "archivo": "cfia_m2.json",
    "titulo": "Metros cuadrados de construcción tramitados",
    "tema": "construccion",
+   "pais": "Costa Rica",
    "rank": 3,
    "estado": "ok"
   },
@@ -30,6 +33,7 @@
    "archivo": "cnp_ferias.json",
    "titulo": "Precios sugeridos en las ferias del agricultor",
    "tema": "precios",
+   "pais": "Costa Rica",
    "rank": 15,
    "estado": "ok"
   },
@@ -38,6 +42,7 @@
    "archivo": "comercio_exterior.json",
    "titulo": "Exportaciones e importaciones de bienes de Costa Rica",
    "tema": "comercio",
+   "pais": "Costa Rica",
    "rank": 2,
    "estado": "ok"
   },
@@ -46,6 +51,7 @@
    "archivo": "cortes_electricos.json",
    "titulo": "Cortes de electricidad programados",
    "tema": "servicios",
+   "pais": "Costa Rica",
    "rank": 8,
    "estado": "ok"
   },
@@ -54,6 +60,7 @@
    "archivo": "inec_indices_construccion.json",
    "titulo": "Índices de precios de la construcción",
    "tema": "construccion",
+   "pais": "Costa Rica",
    "rank": 13,
    "estado": "sin_datos"
   },
@@ -62,6 +69,7 @@
    "archivo": "pima_cenada.json",
    "titulo": "Precios mayoristas de frutas y hortalizas en el CENADA",
    "tema": "precios",
+   "pais": "Costa Rica",
    "rank": 5,
    "estado": "ok"
   },
@@ -70,6 +78,7 @@
    "archivo": "sicop_concursos.json",
    "titulo": "Concursos de compra pública publicados en SICOP",
    "tema": "compras",
+   "pais": "Costa Rica",
    "rank": 1,
    "estado": "sin_datos"
   },
@@ -78,6 +87,7 @@
    "archivo": "sugef_credito.json",
    "titulo": "Crédito y morosidad del sistema financiero",
    "tema": "finanzas",
+   "pais": "Costa Rica",
    "rank": 4,
    "estado": "ok"
   },
@@ -85,7 +95,8 @@
    "id": "sv_remesas",
    "archivo": "sv_remesas.json",
    "titulo": "El Salvador: remesas familiares",
-   "tema": "region",
+   "tema": "finanzas",
+   "pais": "El Salvador",
    "rank": null,
    "estado": "ok"
   }
@@ -159,6 +170,7 @@
   },
   {
    "rank": null,
+   "pais": "Panamá",
    "titulo": "Nivel de Gatún, calado y cupos del Canal",
    "institucion": "Autoridad del Canal de Panamá",
    "motivo": "Autoridad del Canal de Panamá: sus condiciones prohíben publicar el contenido sin consentimiento escrito. Los datos están listos para cuando se obtenga."
