@@ -1,0 +1,11 @@
+name: prueba
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 --version
+          for u in https://www.cnfl.go.cr/servicios/autogestion/suspensiones https://www.sugef.fi.cr/ https://datos.vuce.cr/OpenData/EstadisticasOData.svc/ https://www.ccss.sa.cr/ https://cfia.or.cr/ https://www.cnp.go.cr/ https://bpm.pima.go.cr/ https://agenciaelectricidad.cn.ice.go.cr/ https://api.hacienda.go.cr/indicadores/tc https://portalmacro-backend.bcr.gob.sv/ https://www.jasec.go.cr/ https://www.coopeguanacaste.com/ https://www.recope.go.cr/; do
+            printf '%s ' "$u"; curl -s -o /dev/null -m 30 -A 'datos-geociencias/1.0' -w '%{http_code}\n' "$u" || echo fallo
+          done
