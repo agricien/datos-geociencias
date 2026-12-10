@@ -1,0 +1,79 @@
+{
+ "id": "bccr_tipo_cambio",
+ "tema": "finanzas",
+ "rank": null,
+ "titulo": "Tipo de cambio de referencia del dólar (BCCR)",
+ "subtitulo": "Contexto para leer en colones los demás paneles; el BCCR ya tiene sus propios tableros de tipo de cambio y MONEX, esto no los reemplaza",
+ "institucion": "Banco Central de Costa Rica (BCCR), vía API pública del Ministerio de Hacienda",
+ "fuente_url": "https://www.bccr.fi.cr/cr/es/publicaciones/regimen-cambiario/tipo-de-cambio.html",
+ "licencia": null,
+ "frecuencia": "diaria",
+ "fecha_dato": "2026-12-10",
+ "publicado_fuente": null,
+ "descargado": "2026-12-10T00:13:52-06:00",
+ "proxima_actualizacion": "2026-12-11",
+ "proxima_criterio": "El BCCR fija el tipo de referencia cada día (también fines de semana, con el valor del día hábil); la API de Hacienda lo refleja el mismo día.",
+ "estado": "parcial",
+ "aviso": "Serie incompleta: 2 día(s) desde 2026-12-09. El histórico público no está disponible (gee.bccr.fi.cr retirado; histórico de Hacienda caído; la API del BCCR pide cuenta), así que la línea se arma con los valores diarios observados por este recolector. MONEX no incluido (sólo en el SDDE del BCCR, con token). El histórico de Hacienda (/tc/dolar/historico) respondió HTTP 503 ({\"code\":503,\"status\":\"Service unavailable\"})",
+ "kpis": [
+  {
+   "etiqueta": "Venta de referencia 2026-12-10",
+   "valor": 446.62,
+   "unidad": "₡ por US$",
+   "variacion_pct": null,
+   "nota": "sin dato de hace 30 días todavía (la serie se acumula día a día)"
+  },
+  {
+   "etiqueta": "Compra de referencia 2026-12-10",
+   "valor": 440.96,
+   "unidad": "₡ por US$",
+   "variacion_pct": null,
+   "nota": "sin dato de hace 30 días todavía (la serie se acumula día a día)"
+  },
+  {
+   "etiqueta": "Euro 2026-12-09",
+   "valor": 486.28,
+   "unidad": "₡ por €",
+   "variacion_pct": null,
+   "nota": "1.0888 US$ por € (API de Hacienda)"
+  }
+ ],
+ "vistas": [
+  {
+   "tipo": "linea",
+   "titulo": "Tipo de cambio de referencia del BCCR",
+   "unidad": "₡ por US$",
+   "x": "fecha",
+   "series": [
+    {
+     "nombre": "Venta",
+     "puntos": [
+      [
+       "2026-12-09",
+       446.87
+      ],
+      [
+       "2026-12-10",
+       446.62
+      ]
+     ]
+    },
+    {
+     "nombre": "Compra",
+     "puntos": [
+      [
+       "2026-12-09",
+       441.24
+      ],
+      [
+       "2026-12-10",
+       440.96
+      ]
+     ]
+    }
+   ],
+   "nota": "Tipo de cambio de referencia del BCCR tal como lo republica el Ministerio de Hacienda.",
+   "abela": "Comparación a lo largo del tiempo de dos series diarias: línea."
+  }
+ ]
+}

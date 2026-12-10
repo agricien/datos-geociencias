@@ -1,0 +1,167 @@
+{
+ "generado": "2026-12-10T00:16:55-06:00",
+ "fuentes": [
+  {
+   "id": "bccr_tipo_cambio",
+   "archivo": "bccr_tipo_cambio.json",
+   "titulo": "Tipo de cambio de referencia del dólar (BCCR)",
+   "tema": "finanzas",
+   "rank": null,
+   "estado": "parcial"
+  },
+  {
+   "id": "ccss_patronos",
+   "archivo": "ccss_patronos.json",
+   "titulo": "Patronos, trabajadores asegurados y salarios (CCSS)",
+   "tema": "empleo",
+   "rank": 6,
+   "estado": "ok"
+  },
+  {
+   "id": "cfia_m2",
+   "archivo": "cfia_m2.json",
+   "titulo": "Metros cuadrados de construcción tramitados",
+   "tema": "construccion",
+   "rank": 3,
+   "estado": "ok"
+  },
+  {
+   "id": "cnp_ferias",
+   "archivo": "cnp_ferias.json",
+   "titulo": "Precios sugeridos en las ferias del agricultor",
+   "tema": "precios",
+   "rank": 15,
+   "estado": "ok"
+  },
+  {
+   "id": "comercio_exterior",
+   "archivo": "comercio_exterior.json",
+   "titulo": "Exportaciones e importaciones de bienes de Costa Rica",
+   "tema": "comercio",
+   "rank": 2,
+   "estado": "ok"
+  },
+  {
+   "id": "cortes_electricos",
+   "archivo": "cortes_electricos.json",
+   "titulo": "Cortes de electricidad programados",
+   "tema": "servicios",
+   "rank": 8,
+   "estado": "ok"
+  },
+  {
+   "id": "inec_indices_construccion",
+   "archivo": "inec_indices_construccion.json",
+   "titulo": "Índices de precios de la construcción",
+   "tema": "construccion",
+   "rank": 13,
+   "estado": "sin_datos"
+  },
+  {
+   "id": "pima_cenada",
+   "archivo": "pima_cenada.json",
+   "titulo": "Precios mayoristas de frutas y hortalizas en el CENADA",
+   "tema": "precios",
+   "rank": 5,
+   "estado": "ok"
+  },
+  {
+   "id": "sicop_concursos",
+   "archivo": "sicop_concursos.json",
+   "titulo": "Concursos de compra pública publicados en SICOP",
+   "tema": "compras",
+   "rank": 1,
+   "estado": "sin_datos"
+  },
+  {
+   "id": "sugef_credito",
+   "archivo": "sugef_credito.json",
+   "titulo": "Crédito y morosidad del sistema financiero",
+   "tema": "finanzas",
+   "rank": 4,
+   "estado": "ok"
+  },
+  {
+   "id": "sv_remesas",
+   "archivo": "sv_remesas.json",
+   "titulo": "El Salvador: remesas familiares",
+   "tema": "region",
+   "rank": null,
+   "estado": "ok"
+  }
+ ],
+ "pendientes": [
+  {
+   "rank": 7,
+   "titulo": "Remates judiciales (inmuebles y vehículos)",
+   "institucion": "Poder Judicial · Boletín Judicial",
+   "motivo": "Texto en Nexus PJ sin API ni descarga masiva; hay que leer el boletín diario y separar cada edicto."
+  },
+  {
+   "rank": 9,
+   "titulo": "Lista mensual de morosos tributarios (Ley 10808)",
+   "institucion": "Ministerio de Hacienda",
+   "motivo": "No se encontró aún la publicación oficial de la lista."
+  },
+  {
+   "rank": 10,
+   "titulo": "Estado de la red vial (Ruta 32, Ruta 27, cierres)",
+   "institucion": "MOPT y CONAVI",
+   "motivo": "Sólo comunicados y redes sociales; no hay un registro estructurado de cierres."
+  },
+  {
+   "rank": 14,
+   "titulo": "Hechos relevantes, emisiones y fondos (RNVI)",
+   "institucion": "SUGEVAL",
+   "motivo": "Consultas web; falta definir qué serie sirve al negocio."
+  },
+  {
+   "rank": 16,
+   "titulo": "Demanda y generación eléctrica diaria",
+   "institucion": "ICE · CENCE",
+   "motivo": "PDF diario «El Estado del SEN»; requiere extraer la serie de cada PDF."
+  },
+  {
+   "rank": 17,
+   "titulo": "Decretos, reglamentos y solicitudes de marca",
+   "institucion": "Imprenta Nacional · La Gaceta",
+   "motivo": "PDF/HTML diario sin API ni RSS."
+  },
+  {
+   "rank": 18,
+   "titulo": "Quiebras, concursos y sucesorios",
+   "institucion": "Poder Judicial · Boletín Judicial",
+   "motivo": "Igual que los remates: texto diario sin estructura."
+  },
+  {
+   "rank": 19,
+   "titulo": "Sociedades (altas y bajas) e inscripción de vehículos",
+   "institucion": "Registro Nacional",
+   "motivo": "Sólo compendio anual en PDF; el detalle es de pago."
+  },
+  {
+   "rank": 20,
+   "titulo": "Movimiento portuario (Caldera, Moín)",
+   "institucion": "INCOP · JAPDEVA · APM",
+   "motivo": "Informe anual en PDF; del Caribe no hay series públicas."
+  },
+  {
+   "rank": 21,
+   "titulo": "Tráfico por aeropuerto (SJO, Liberia)",
+   "institucion": "DGAC",
+   "motivo": "Resúmenes anuales/semestrales en PDF con rezago."
+  },
+  {
+   "rank": 23,
+   "titulo": "Encuesta Continua de Empleo",
+   "institucion": "INEC",
+   "motivo": "El sitio del INEC rechaza las descargas automáticas."
+  },
+  {
+   "rank": null,
+   "titulo": "Nivel de Gatún, calado y cupos del Canal",
+   "institucion": "Autoridad del Canal de Panamá",
+   "motivo": "Autoridad del Canal de Panamá: sus condiciones prohíben publicar el contenido sin consentimiento escrito. Los datos están listos para cuando se obtenga."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datos públicos sin tablero · geociencias.net</title>
+<meta name="description" content="Tablero de datos públicos de actualización frecuente de Costa Rica, Panamá y El Salvador que no tenían dashboard: compras públicas, comercio exterior, construcción, precios, crédito y servicios.">
+<meta property="og:title" content="Datos públicos sin tablero · geociencias.net">
+<meta property="og:description" content="Compras públicas, comercio exterior, construcción, precios, crédito y servicios en mapas y gráficos, con fuente y fecha de cada dato.">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="estilo.css">
+<script src="lib/d3.v7.9.0.min.js" defer></script>
+<script src="lib/leaflet.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="cab">
+  <a href="https://www.geociencias.net/" class="marca">geociencias.net</a>
+  <nav aria-label="Secciones"><a href="https://www.geociencias.net/">Inicio</a><a href="https://www.geociencias.net/galeria/">Galería</a><a href="./" aria-current="page">Datos</a></nav>
+</header>
+<main>
+  <h1>Datos públicos que no tenían tablero</h1>
+  <p class="lead">Fuentes oficiales de actualización frecuente que hoy se publican en PDF, Excel, buscadores o avisos sueltos, ordenadas por su importancia para el comercio y los negocios. Lo que se puede ubicar va en mapa; lo demás, en el gráfico que corresponde a la pregunta (comparar, distribuir, componer o relacionar). Cada panel dice de dónde sale el dato, a qué fecha corresponde y cuándo debería renovarse.</p>
+  <div id="resumen" class="resumen" aria-live="polite"></div>
+  <div class="filtros" role="toolbar" aria-label="Filtrar por tema" id="filtros"></div>
+  <div id="paneles"></div>
+  <section class="pend" id="pendientes" hidden>
+    <h2>En la fila: fuentes del ranking todavía sin panel</h2>
+    <p class="lead">Están en el informe pero aún no se pueden bajar de forma estable y legítima (requieren sesión, bloquean consultas automáticas o sólo existen en PDF anual).</p>
+    <div class="tw"><table id="tPend"><thead><tr><th>#</th><th>Fuente</th><th>Institución</th><th>Por qué no está aún</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="metodo">
+    <h2>Cómo se arma</h2>
+    <ul>
+      <li><b>Sólo datos oficiales y reales.</b> Si una fuente falla, el panel conserva la última descarga buena y lo avisa; nunca se rellenan huecos.</li>
+      <li><b>Fechas.</b> «Datos al» es el último período que cubre la fuente; «Descargado» es cuándo lo bajamos; «Próxima» es cuándo se espera la siguiente publicación de la institución, según su calendario observado.</li>
+      <li><b>Mapas.</b> Coropletas con cortes por cuantiles en una sola tonalidad (más oscuro = más). Los puntos de ubicación aproximada usan el centroide del distrito o cantón.</li>
+      <li><b>Gráficos.</b> El tipo sigue el diagrama de elección de A. Abela: líneas para cambios en el tiempo, barras horizontales para comparar muchos elementos, barras apiladas para composición. Cada gráfico tiene su tabla.</li>
+      <li>Análisis independiente de datos públicos; no sustituye las cifras oficiales de cada institución.</li>
+    </ul>
+    <p class="gen" id="generado"></p>
+  </section>
+</main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+</body>
+</html>

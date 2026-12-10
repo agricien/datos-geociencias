@@ -1,0 +1,78 @@
+:root{--fondo:#efe9df;--sup:#fffaf3;--texto:#2b2118;--suave:#6b5d50;--borde:#e2d8ca;--acento:#9c4221;
+  --grid:#e6ddd0;--vacio:#d9d1c6;--neutro:#efefef;
+  --s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;--s7:#6a4ce2;--s8:#ec4647;
+  --q1:#cce3fd;--q2:#9dc8f7;--q3:#6aabf1;--q4:#338ced;--q5:#2370cd;--q6:#1757ac;--q7:#0e3d7e;
+  --ok:#0a7d2c;--warn:#b36b00;--mal:#b3261e}
+@media (prefers-color-scheme:dark){:root{--fondo:#1b1714;--sup:#26201b;--texto:#efe6da;--suave:#b5a796;--borde:#3a3029;
+  --grid:#3a3029;--vacio:#4a4038;--neutro:#383838;
+  --s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--s7:#9887ef;--s8:#eb6263;
+  --q1:#17324f;--q2:#0e3d7e;--q3:#1757ac;--q4:#2370cd;--q5:#338ced;--q6:#6aabf1;--q7:#b6d5f8;
+  --ok:#4cc36a;--warn:#e0a03a;--mal:#ef6b62}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+header.cab{max-width:1120px;margin:0 auto;padding:18px 16px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header.cab a{color:var(--texto);text-decoration:none;font-weight:600}
+header.cab nav{display:flex;gap:4px;flex-wrap:wrap}
+header.cab nav a{padding:6px 10px;border-radius:8px;font-size:14px}
+header.cab nav a:hover,header.cab nav a:focus-visible{background:color-mix(in srgb,var(--texto) 8%,transparent);outline:none}
+header.cab nav a[aria-current]{background:var(--acento);color:#fff}
+main{max-width:1120px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:12px 0 8px}
+h2{font-size:22px;margin:0 0 6px}
+.lead{color:var(--suave);max-width:780px;margin:0 0 20px}
+a{color:var(--acento)}
+.resumen{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:0 0 18px}
+.resumen .r{background:var(--sup);border:1px solid var(--borde);border-radius:12px;padding:10px 14px}
+.resumen .r b{display:block;font-size:26px;line-height:1.2}
+.resumen .r span{color:var(--suave);font-size:13px}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px;position:sticky;top:0;background:var(--fondo);padding:8px 0;z-index:500}
+.filtros button{font:inherit;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--borde);background:var(--sup);color:var(--texto);cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--acento);color:#fff;border-color:var(--acento)}
+.panel{background:var(--sup);border:1px solid var(--borde);border-radius:14px;padding:16px 18px 18px;margin:0 0 20px;border-top:4px solid var(--acento)}
+.panel header{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.panel h2 .rk{display:inline-block;min-width:30px;padding:0 8px;margin-right:8px;border-radius:8px;background:var(--acento);color:#fff;font-size:15px;text-align:center;vertical-align:3px}
+.panel .sub{color:var(--suave);margin:0 0 10px;max-width:820px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--suave);border-top:1px solid var(--borde);border-bottom:1px solid var(--borde);padding:8px 0;margin:0 0 12px}
+.meta b{color:var(--texto);font-weight:600}
+.estado{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
+.estado.ok{color:var(--ok)}.estado.parcial{color:var(--warn)}.estado.sin_datos{color:var(--mal)}
+.estado.vencido{color:var(--warn)}
+.aviso{font-size:14px;background:color-mix(in srgb,var(--warn) 12%,transparent);border-left:4px solid var(--warn);padding:8px 12px;border-radius:6px;margin:0 0 12px}
+.kpis{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.kpi{border:1px solid var(--borde);border-radius:10px;padding:8px 12px;min-width:160px}
+.kpi .v{font-size:22px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.kpi .e{font-size:13px;color:var(--suave)}
+.kpi .d{font-size:13px;font-weight:600}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin:0 0 8px}
+.tabs button{font:inherit;font-size:13.5px;padding:5px 10px;border-radius:8px;border:1px solid var(--borde);background:transparent;color:var(--texto);cursor:pointer}
+.tabs button[aria-selected=true]{background:color-mix(in srgb,var(--acento) 14%,transparent);border-color:var(--acento);font-weight:600}
+.vista h3{font-size:16px;margin:4px 0 2px}
+.vista .nota{font-size:13px;color:var(--suave);margin:6px 0 0}
+.vista .abela{font-size:12.5px;color:var(--suave);font-style:italic;margin:2px 0 0}
+.lienzo{position:relative;width:100%}
+.lienzo>svg{display:block;width:100%;height:auto;overflow:visible}
+.lienzo>svg text{fill:var(--suave);font-size:12px}
+.lienzo>svg .eje path,.lienzo>svg .eje line{stroke:var(--grid)}
+.lienzo>svg .rej line{stroke:var(--grid)}
+.lienzo>svg .rej path{display:none}
+.lienzo>svg .lbl{fill:var(--texto);font-size:12px}
+.mapa{height:460px;border-radius:10px;border:1px solid var(--borde)}
+.leyenda{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin:6px 0 0;color:var(--texto)}
+.leyenda i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.vtabla{margin:8px 0 0}
+.vtabla summary{cursor:pointer;font-size:13.5px;color:var(--acento);font-weight:600}
+.tw{overflow:auto;max-height:420px;border:1px solid var(--borde);border-radius:8px;margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:6px 10px;border-bottom:1px solid var(--borde);text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--sup);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tip{position:fixed;z-index:2000;pointer-events:none;background:var(--sup);color:var(--texto);border:1px solid var(--borde);box-shadow:0 6px 18px rgba(0,0,0,.18);border-radius:8px;padding:7px 10px;font-size:13px;max-width:300px}
+.tip b{display:block}
+.pend,.metodo{background:var(--sup);border:1px solid var(--borde);border-radius:14px;padding:16px 18px;margin:0 0 20px}
+.metodo li{margin:0 0 6px}
+.gen{font-size:13px;color:var(--suave)}
+.leaflet-container{background:var(--fondo);font:inherit}
+.leaflet-popup-content{font-size:13px}
+@media (max-width:600px){.mapa{height:360px}.panel{padding:12px}}
+@media print{.filtros,.tabs{display:none}.panel{break-inside:avoid}}
+.leyenda i.sd{background:repeating-linear-gradient(45deg,var(--vacio) 0 2px,transparent 2px 5px)!important;border:1px solid var(--vacio)}

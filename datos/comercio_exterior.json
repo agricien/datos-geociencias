@@ -1,0 +1,699 @@
+{
+ "id": "comercio_exterior",
+ "tema": "comercio",
+ "rank": 2,
+ "titulo": "Exportaciones e importaciones de bienes de Costa Rica",
+ "subtitulo": "A qué mercados y con qué productos crece o cae lo que vende el país, mes a mes",
+ "institucion": "Promotora del Comercio Exterior (PROCOMER); importaciones por origen: UN Comtrade",
+ "fuente_url": "https://datos.vuce.cr/OpenData/EstadisticasOData.svc/",
+ "licencia": null,
+ "frecuencia": "mensual",
+ "fecha_dato": "2026-10-31",
+ "publicado_fuente": null,
+ "descargado": "2026-12-10T00:12:51-06:00",
+ "proxima_actualizacion": "2026-12-15",
+ "proxima_criterio": "PROCOMER no publica calendario. Observado: el 09/12/2026 el OData ya traía exportaciones de octubre 2026 (un mes nuevo hacia la primera quincena del mes siguiente al cierre +1). Estimado, no oficial.",
+ "estado": "ok",
+ "aviso": "Cifras preliminares de PROCOMER. Importaciones por origen tomadas de UN Comtrade (fuente secundaria, anual) porque el OData de PROCOMER sólo las da registro a registro. Destinos sin polígono en el mapa 1:110m (suman US$ 296.1 M): Hong Kong (126.3 M), Singapur (92.6 M), Aruba (25.7 M), Barbados (15.2 M), Curacao (6.1 M), Guadalupe (5.0 M), Martinica (4.9 M), Granada (4.5 M) …",
+ "kpis": [
+  {
+   "etiqueta": "Exportaciones últimos 12 meses",
+   "valor": 25062.4,
+   "unidad": "millones US$ FOB",
+   "variacion_pct": -2.1,
+   "nota": "2025-11 a 2026-10 vs. los 12 meses anteriores (cifras preliminares)"
+  },
+  {
+   "etiqueta": "Exportaciones 2026-10",
+   "valor": 2096.1,
+   "unidad": "millones US$ FOB",
+   "variacion_pct": -11.2,
+   "nota": "vs. 2025-10"
+  },
+  {
+   "etiqueta": "Importaciones 2025 (UN Comtrade)",
+   "valor": 25095.9,
+   "unidad": "millones US$ CIF",
+   "variacion_pct": null,
+   "nota": "Fuente secundaria: lo que Costa Rica reportó a la ONU; anual"
+  }
+ ],
+ "vistas": [
+  {
+   "tipo": "coropleta",
+   "nivel": "pais",
+   "geo": "paises.geojson",
+   "clave": "iso3",
+   "titulo": "Exportaciones de Costa Rica por país de destino, 2025-11 a 2026-10",
+   "unidad": "millones US$ FOB",
+   "valores": {
+    "ESP": 377.395,
+    "NIC": 933.876,
+    "USA": 11343.294,
+    "GBR": 266.283,
+    "MYS": 487.928,
+    "GTM": 1125.678,
+    "HND": 802.119,
+    "ECU": 82.253,
+    "PRI": 127.04,
+    "SLV": 628.246,
+    "COL": 61.885,
+    "PAN": 683.715,
+    "DEU": 162.675,
+    "CHN": 720.358,
+    "MEX": 327.366,
+    "DOM": 373.557,
+    "NLD": 2415.064,
+    "ITA": 226.003,
+    "BHS": 20.056,
+    "POL": 23.014,
+    "ARG": 23.512,
+    "PER": 160.875,
+    "KOR": 62.066,
+    "DNK": 22.01,
+    "CAN": 112.57,
+    "AUS": 31.905,
+    "BEL": 1096.58,
+    "FRA": 135.539,
+    "SAU": 11.374,
+    "JPN": 300.62,
+    "JAM": 84.336,
+    "LTU": 0.497,
+    "FIN": 26.688,
+    "CHL": 33.86,
+    "TWN": 73.84,
+    "URY": 6.676,
+    "GUY": 22.315,
+    "LBN": 1.886,
+    "PHL": 14.531,
+    "BRA": 45.39,
+    "TUR": 64.653,
+    "HUN": 48.55,
+    "MAR": 24.196,
+    "CHE": 11.814,
+    "DZA": 60.453,
+    "LBY": 9.534,
+    "GRC": 18.034,
+    "NZL": 5.058,
+    "TTO": 57.223,
+    "IRL": 151.063,
+    "PRT": 68.321,
+    "SYR": 7.02,
+    "RUS": 30.023,
+    "TUN": 1.482,
+    "EGY": 1.449,
+    "ARE": 23.941,
+    "IND": 100.386,
+    "VEN": 21.871,
+    "BLZ": 84.575,
+    "ZAF": 7.244,
+    "HTI": 18.155,
+    "SUR": 15.666,
+    "ISR": 30.168,
+    "THA": 25.236,
+    "FJI": 0.007,
+    "BOL": 0.882,
+    "NOR": 32.388,
+    "CMR": 0.966,
+    "MNE": 2.593,
+    "CZE": 3.061,
+    "SWE": 15.164,
+    "MMR": 0.003,
+    "VNM": 247.291,
+    "KWT": 0.346,
+    "NCL": 0.068,
+    "IRQ": 0.004,
+    "KAZ": 0.275,
+    "AUT": 0.347,
+    "ROU": 3.116,
+    "PRY": 5.124,
+    "KEN": 0.482,
+    "OMN": 0.084,
+    "SRB": 0.484,
+    "IDN": 3.065,
+    "PAK": 78.58,
+    "BGD": 0.119,
+    "CYP": 0.042,
+    "SEN": 0.602,
+    "MNG": 0.336,
+    "SLE": 0.378,
+    "GAB": 0.002,
+    "ETH": 0.033,
+    "BGR": 0.008,
+    "EST": 0.487,
+    "SVK": 0.134,
+    "LKA": 0.066,
+    "JOR": 0.758,
+    "PSE": 0.0,
+    "UKR": 0.097,
+    "LVA": 3.21,
+    "GEO": 0.057,
+    "UGA": 0.325,
+    "CUB": 15.851,
+    "MWI": 0.0,
+    "NGA": 1.222,
+    "TZA": 0.016,
+    "CIV": 0.324,
+    "COG": 0.056,
+    "AGO": 5.769,
+    "ZWE": 0.004,
+    "QAT": 0.063,
+    "MRT": 0.004,
+    "HRV": 0.473,
+    "KHM": 0.04,
+    "ALB": 0.029,
+    "NPL": 0.01,
+    "LBR": 0.113,
+    "SSD": 0.061,
+    "SVN": 0.086,
+    "SLB": 0.004,
+    "LUX": 0.231,
+    "VUT": 0.003
+   },
+   "escala": "secuencial",
+   "nota": "PROCOMER, todos los regímenes (definitivo, zona franca, perfeccionamiento activo). Cifras preliminares. Escala muy sesgada: Estados Unidos concentra cerca de la mitad.",
+   "abela": "Dato ubicable en el espacio (país de destino): va en mapa coroplético."
+  },
+  {
+   "tipo": "linea",
+   "titulo": "Exportaciones mensuales de bienes, 2024 en adelante",
+   "unidad": "millones US$ FOB",
+   "x": "fecha",
+   "series": [
+    {
+     "nombre": "Exportaciones (PROCOMER)",
+     "puntos": [
+      [
+       "2024-01-31",
+       1448.45
+      ],
+      [
+       "2024-02-29",
+       1683.44
+      ],
+      [
+       "2024-03-31",
+       1866.98
+      ],
+      [
+       "2024-04-30",
+       1639.84
+      ],
+      [
+       "2024-05-31",
+       1913.49
+      ],
+      [
+       "2024-06-30",
+       1874.21
+      ],
+      [
+       "2024-07-31",
+       1769.43
+      ],
+      [
+       "2024-08-31",
+       1797.07
+      ],
+      [
+       "2024-09-30",
+       1935.76
+      ],
+      [
+       "2024-10-31",
+       2017.77
+      ],
+      [
+       "2024-11-30",
+       2023.73
+      ],
+      [
+       "2024-12-31",
+       1979.29
+      ],
+      [
+       "2025-01-31",
+       1563.62
+      ],
+      [
+       "2025-02-28",
+       2068.85
+      ],
+      [
+       "2025-03-31",
+       2315.28
+      ],
+      [
+       "2025-04-30",
+       1990.77
+      ],
+      [
+       "2025-05-31",
+       2203.52
+      ],
+      [
+       "2025-06-30",
+       2347.88
+      ],
+      [
+       "2025-07-31",
+       2345.34
+      ],
+      [
+       "2025-08-31",
+       2140.75
+      ],
+      [
+       "2025-09-30",
+       2269.71
+      ],
+      [
+       "2025-10-31",
+       2361.79
+      ],
+      [
+       "2025-11-30",
+       2411.2
+      ],
+      [
+       "2025-12-31",
+       2134.23
+      ],
+      [
+       "2026-01-31",
+       1795.98
+      ],
+      [
+       "2026-02-28",
+       2106.49
+      ],
+      [
+       "2026-03-31",
+       2252.42
+      ],
+      [
+       "2026-04-30",
+       1927.77
+      ],
+      [
+       "2026-05-31",
+       2170.55
+      ],
+      [
+       "2026-06-30",
+       2226.5
+      ],
+      [
+       "2026-07-31",
+       2086.87
+      ],
+      [
+       "2026-08-31",
+       1958.02
+      ],
+      [
+       "2026-09-30",
+       1896.25
+      ],
+      [
+       "2026-10-31",
+       2096.11
+      ]
+     ]
+    }
+   ],
+   "nota": "Importaciones mensuales no incluidas: el servicio OData las publica registro a registro (~180 000 por mes) y no hay agregado mensual público alternativo accesible.",
+   "abela": "Comparación a lo largo del tiempo, muchos períodos: línea."
+  },
+  {
+   "tipo": "barras_h",
+   "titulo": "15 principales productos exportados, 2025-11 a 2026-10",
+   "unidad": "millones US$ FOB",
+   "x": "categoria",
+   "series": [
+    {
+     "nombre": "Exportaciones",
+     "puntos": [
+      [
+       "OTRAS AGUJAS Y CATÉTERES, CÁNULAS E INSTRUMENTOS SIMILARES",
+       4223.9
+      ],
+      [
+       "OTROS DISPOSITIVOS DE USO MÉDICO",
+       3314.8
+      ],
+      [
+       "PRÓTESIS DE USO MÉDICO",
+       1990.7
+      ],
+      [
+       "PIÑA",
+       1441.1
+      ],
+      [
+       "CIRCUITOS INTEGRADOS Y MICROESTRUCTURAS ELECTRÓNICAS",
+       1118.8
+      ],
+      [
+       "BANANO",
+       1092.4
+      ],
+      [
+       "LOS DEMÁS JARABES Y CONCENTRADOS PARA LA PREPARACIÓN DE BEBIDAS GASEADAS",
+       794.9
+      ],
+      [
+       "CABLES ELÉCTRICOS",
+       468.9
+      ],
+      [
+       "EQUIPOS DE INFUSIÓN Y TRANSFUSIÓN DE SUEROS",
+       436.0
+      ],
+      [
+       "CAFÉ ORO",
+       430.0
+      ],
+      [
+       "JUGOS Y CONCENTRADOS DE FRUTAS",
+       394.0
+      ],
+      [
+       "APARATOS DE ELECTRODIAGNÓSTICO",
+       390.1
+      ],
+      [
+       "MATERIALES ELÉCTRICOS",
+       372.5
+      ],
+      [
+       "MEDICAMENTOS",
+       275.0
+      ],
+      [
+       "ACEITE DE PALMA",
+       266.6
+      ]
+     ]
+    }
+   ],
+   "nota": "Agrupado por la descripción de producto de PROCOMER (desc_procomer).",
+   "abela": "Comparación entre categorías con nombres largos: barras horizontales."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "20 principales destinos, 2025-11 a 2026-10",
+   "columnas": [
+    "País",
+    "Millones US$ FOB",
+    "% del total"
+   ],
+   "filas": [
+    [
+     "Estados Unidos",
+     11343.3,
+     45.3
+    ],
+    [
+     "Holanda",
+     2415.1,
+     9.6
+    ],
+    [
+     "Guatemala",
+     1125.7,
+     4.5
+    ],
+    [
+     "Bélgica",
+     1096.6,
+     4.4
+    ],
+    [
+     "Nicaragua",
+     933.9,
+     3.7
+    ],
+    [
+     "Honduras",
+     802.1,
+     3.2
+    ],
+    [
+     "China",
+     720.4,
+     2.9
+    ],
+    [
+     "Panamá",
+     683.7,
+     2.7
+    ],
+    [
+     "El Salvador",
+     628.2,
+     2.5
+    ],
+    [
+     "Malasia",
+     487.9,
+     1.9
+    ],
+    [
+     "España",
+     377.4,
+     1.5
+    ],
+    [
+     "República Dominicana",
+     373.6,
+     1.5
+    ],
+    [
+     "México",
+     327.4,
+     1.3
+    ],
+    [
+     "Japón",
+     300.6,
+     1.2
+    ],
+    [
+     "Reino Unido-No UE",
+     266.3,
+     1.1
+    ],
+    [
+     "Vietnam",
+     247.3,
+     1.0
+    ],
+    [
+     "Italia",
+     226.0,
+     0.9
+    ],
+    [
+     "Alemania",
+     162.7,
+     0.6
+    ],
+    [
+     "Perú",
+     160.9,
+     0.6
+    ],
+    [
+     "Irlanda",
+     151.1,
+     0.6
+    ]
+   ],
+   "abela": "Consulta de valores exactos: tabla."
+  },
+  {
+   "tipo": "coropleta",
+   "nivel": "pais",
+   "geo": "paises.geojson",
+   "clave": "iso3",
+   "titulo": "Importaciones de Costa Rica por país de origen, 2025 (fuente secundaria)",
+   "unidad": "millones US$ CIF",
+   "valores": {
+    "AFG": 0.083,
+    "ALB": 0.058,
+    "ATA": 0.003,
+    "DZA": 0.01,
+    "AGO": 0.014,
+    "AZE": 0.0,
+    "ARG": 218.968,
+    "AUS": 8.014,
+    "AUT": 61.013,
+    "BHS": 0.003,
+    "BGD": 32.718,
+    "ARM": 0.003,
+    "BEL": 118.824,
+    "BOL": 2.403,
+    "BIH": 0.345,
+    "BWA": 0.02,
+    "BRA": 500.462,
+    "BLZ": 1.543,
+    "BRN": 0.01,
+    "BGR": 7.056,
+    "MMR": 1.273,
+    "BLR": 0.463,
+    "KHM": 16.942,
+    "CMR": 0.002,
+    "CAN": 316.499,
+    "CAF": 0.002,
+    "LKA": 5.914,
+    "TCD": 0.0,
+    "CHL": 408.943,
+    "CHN": 4626.877,
+    "COL": 469.803,
+    "COG": 0.002,
+    "COD": 0.001,
+    "HRV": 2.85,
+    "CUB": 0.204,
+    "CYP": 0.612,
+    "CZE": 18.458,
+    "BEN": 0.0,
+    "DNK": 93.806,
+    "DOM": 64.724,
+    "ECU": 59.674,
+    "SLV": 285.82,
+    "ETH": 0.314,
+    "EST": 2.312,
+    "FJI": 0.12,
+    "FIN": 30.653,
+    "FRA": 182.264,
+    "ATF": 0.001,
+    "GEO": 0.958,
+    "GMB": 0.063,
+    "PSE": 0.0,
+    "DEU": 694.627,
+    "GHA": 0.001,
+    "GRC": 14.863,
+    "GRL": 0.0,
+    "GTM": 622.292,
+    "GIN": 0.001,
+    "GUY": 0.454,
+    "HTI": 0.397,
+    "HND": 189.979,
+    "HUN": 42.375,
+    "ISL": 1.065,
+    "IDN": 147.115,
+    "IRN": 0.08,
+    "IRL": 175.427,
+    "ISR": 35.841,
+    "ITA": 330.165,
+    "CIV": 0.048,
+    "JAM": 0.709,
+    "JPN": 534.444,
+    "KAZ": 0.023,
+    "JOR": 1.455,
+    "KEN": 0.178,
+    "PRK": 0.258,
+    "KOR": 278.161,
+    "KWT": 0.007,
+    "KGZ": 0.0,
+    "LAO": 0.682,
+    "LBN": 0.153,
+    "LSO": 0.081,
+    "LVA": 2.394,
+    "LBR": 0.001,
+    "LBY": 0.002,
+    "LTU": 5.611,
+    "LUX": 1.893,
+    "MDG": 0.133,
+    "MWI": 0.002,
+    "MYS": 90.847,
+    "MLI": 0.002,
+    "MRT": 0.014,
+    "MEX": 1518.764,
+    "MNG": 0.012,
+    "MDA": 0.012,
+    "MNE": 0.001,
+    "MAR": 6.361,
+    "MOZ": 0.007,
+    "OMN": 2.227,
+    "NAM": 0.005,
+    "NPL": 0.038,
+    "NLD": 244.585,
+    "NCL": 0.131,
+    "VUT": 0.066,
+    "NZL": 11.256,
+    "NIC": 213.655,
+    "NER": 0.0,
+    "NGA": 0.284,
+    "NOR": 28.873,
+    "PAK": 10.056,
+    "PAN": 326.763,
+    "PNG": 0.565,
+    "PRY": 42.043,
+    "PER": 143.184,
+    "PHL": 27.323,
+    "POL": 53.23,
+    "PRT": 23.425,
+    "GNB": 0.002,
+    "QAT": 3.034,
+    "ROU": 8.451,
+    "RUS": 77.919,
+    "SAU": 8.832,
+    "SEN": 0.027,
+    "SRB": 1.876,
+    "SLE": 0.009,
+    "IND": 362.898,
+    "SVK": 6.198,
+    "VNM": 226.933,
+    "SVN": 19.481,
+    "SOM": 0.0,
+    "ZAF": 5.61,
+    "ZWE": 0.0,
+    "ESP": 471.045,
+    "SSD": 0.445,
+    "SDN": 0.0,
+    "ESH": 0.0,
+    "SUR": 0.079,
+    "SWZ": 0.004,
+    "SWE": 59.58,
+    "CHE": 227.855,
+    "SYR": 0.022,
+    "TJK": 0.005,
+    "THA": 225.704,
+    "TTO": 8.429,
+    "ARE": 32.219,
+    "TUN": 3.634,
+    "TUR": 117.61,
+    "TKM": 0.011,
+    "UGA": 0.011,
+    "UKR": 6.966,
+    "MKD": 0.176,
+    "EGY": 9.01,
+    "GBR": 154.918,
+    "TZA": 0.002,
+    "USA": 9241.874,
+    "BFA": 0.0,
+    "URY": 90.044,
+    "UZB": 0.127,
+    "VEN": 8.326,
+    "ZMB": 0.126
+   },
+   "escala": "secuencial",
+   "nota": "UN Comtrade (vista previa pública, sin clave), dato anual reportado por Costa Rica. No es PROCOMER: puede diferir de las cifras nacionales.",
+   "abela": "Dato ubicable en el espacio (país de origen): mapa coroplético."
+  }
+ ],
+ "ranks": [
+  2,
+  11
+ ],
+ "fuentes_secundarias": [
+  {
+   "nombre": "UN Comtrade (vista previa pública)",
+   "url": "https://comtradeplus.un.org/",
+   "uso": "importaciones anuales por origen"
+  }
+ ],
+ "portal_verificacion": "https://servicios.procomer.go.cr/PortalEstadistico/"
+}

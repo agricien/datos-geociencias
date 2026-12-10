@@ -1,0 +1,382 @@
+{
+ "id": "sv_remesas",
+ "tema": "region",
+ "rank": null,
+ "titulo": "El Salvador: remesas familiares",
+ "subtitulo": "Cuánto dinero llega del exterior cada mes y a qué departamentos: termómetro del consumo salvadoreño",
+ "institucion": "Banco Central de Reserva de El Salvador (BCR)",
+ "fuente_url": "https://estadisticas.bcr.gob.sv/serie/ingresos-mensuales-de-remesas-familiares",
+ "licencia": null,
+ "frecuencia": "mensual",
+ "fecha_dato": "2026-10-31",
+ "publicado_fuente": null,
+ "descargado": "2026-12-09T23:49:41-06:00",
+ "proxima_actualizacion": "2026-12-23",
+ "proxima_criterio": "Fecha que anuncia el BCR en la página de la serie («Próxima fecha de publicación»).",
+ "estado": "ok",
+ "aviso": null,
+ "kpis": [
+  {
+   "etiqueta": "Remesas de octubre 2026",
+   "valor": 865.0,
+   "unidad": "millones de US$",
+   "variacion_pct": 1.41,
+   "nota": "vs. octubre 2025; cifra preliminar"
+  },
+  {
+   "etiqueta": "Acumulado enero–octubre 2026",
+   "valor": 8484.9,
+   "unidad": "millones de US$",
+   "variacion_pct": 3.32,
+   "nota": "vs. mismo período 2025"
+  },
+  {
+   "etiqueta": "Peso de Estados Unidos",
+   "valor": 92.3,
+   "unidad": "% del total",
+   "variacion_pct": null,
+   "nota": "enero–octubre 2026"
+  },
+  {
+   "etiqueta": "Departamento que más recibe",
+   "valor": 18.3,
+   "unidad": "% del total",
+   "variacion_pct": 3.0,
+   "nota": "San Salvador; variación vs. 2025"
+  }
+ ],
+ "vistas": [
+  {
+   "tipo": "linea",
+   "x": "fecha",
+   "unidad": "millones de US$",
+   "titulo": "Ingresos mensuales de remesas familiares",
+   "series": [
+    {
+     "nombre": "Remesas familiares",
+     "puntos": [
+      [
+       "2023-01-31",
+       602.18
+      ],
+      [
+       "2023-02-28",
+       612.81
+      ],
+      [
+       "2023-03-31",
+       721.87
+      ],
+      [
+       "2023-04-30",
+       672.62
+      ],
+      [
+       "2023-05-31",
+       761.38
+      ],
+      [
+       "2023-06-30",
+       695.2
+      ],
+      [
+       "2023-07-31",
+       699.49
+      ],
+      [
+       "2023-08-31",
+       682.77
+      ],
+      [
+       "2023-09-30",
+       674.13
+      ],
+      [
+       "2023-10-31",
+       694.48
+      ],
+      [
+       "2023-11-30",
+       657.78
+      ],
+      [
+       "2023-12-31",
+       800.71
+      ],
+      [
+       "2024-01-31",
+       599.85
+      ],
+      [
+       "2024-02-29",
+       631.47
+      ],
+      [
+       "2024-03-31",
+       688.39
+      ],
+      [
+       "2024-04-30",
+       749.42
+      ],
+      [
+       "2024-05-31",
+       763.76
+      ],
+      [
+       "2024-06-30",
+       669.14
+      ],
+      [
+       "2024-07-31",
+       714.0
+      ],
+      [
+       "2024-08-31",
+       709.06
+      ],
+      [
+       "2024-09-30",
+       683.14
+      ],
+      [
+       "2024-10-31",
+       732.41
+      ],
+      [
+       "2024-11-30",
+       706.33
+      ],
+      [
+       "2024-12-31",
+       832.73
+      ],
+      [
+       "2025-01-31",
+       676.29
+      ],
+      [
+       "2025-02-28",
+       730.35
+      ],
+      [
+       "2025-03-31",
+       863.05
+      ],
+      [
+       "2025-04-30",
+       807.24
+      ],
+      [
+       "2025-05-31",
+       899.08
+      ],
+      [
+       "2025-06-30",
+       865.38
+      ],
+      [
+       "2025-07-31",
+       872.89
+      ],
+      [
+       "2025-08-31",
+       824.96
+      ],
+      [
+       "2025-09-30",
+       819.74
+      ],
+      [
+       "2025-10-31",
+       852.99
+      ],
+      [
+       "2025-11-30",
+       814.82
+      ],
+      [
+       "2025-12-31",
+       961.12
+      ],
+      [
+       "2026-01-31",
+       759.45
+      ],
+      [
+       "2026-02-28",
+       765.33
+      ],
+      [
+       "2026-03-31",
+       910.81
+      ],
+      [
+       "2026-04-30",
+       851.13
+      ],
+      [
+       "2026-05-31",
+       923.05
+      ],
+      [
+       "2026-06-30",
+       850.83
+      ],
+      [
+       "2026-07-31",
+       864.25
+      ],
+      [
+       "2026-08-31",
+       863.43
+      ],
+      [
+       "2026-09-30",
+       831.64
+      ],
+      [
+       "2026-10-31",
+       865.0
+      ]
+     ]
+    }
+   ],
+   "nota": "Cifras preliminares (p). El BCR revisa cada enero hasta tres años atrás. Incluye remesas en efectivo estimadas por encuesta, billeteras de criptomonedas y recargas móviles.",
+   "abela": "Una variable a lo largo de muchos períodos → línea."
+  },
+  {
+   "tipo": "coropleta",
+   "nivel": "sv_departamento",
+   "geo": "sv_departamentos.geojson",
+   "clave": "codigo",
+   "titulo": "Remesas recibidas por departamento, enero–octubre 2026",
+   "unidad": "millones de US$",
+   "valores": {
+    "01": 352.63,
+    "02": 660.48,
+    "03": 441.26,
+    "04": 494.75,
+    "05": 717.37,
+    "06": 1556.63,
+    "07": 237.98,
+    "08": 364.07,
+    "09": 372.31,
+    "10": 293.11,
+    "11": 640.78,
+    "12": 941.9,
+    "13": 373.08,
+    "14": 597.78
+   },
+   "escala": "secuencial",
+   "nota": "Departamento donde se paga o abona la remesa. Fuera del mapa: Efectivo o bolsillo 327.2; Billeteras digitales de criptomonedas 57.1; Departamento no especificado 43.6; Recargas a teléfonos móviles 12.8 millones.",
+   "abela": "Dato ubicado en el espacio → mapa coroplético."
+  },
+  {
+   "tipo": "coropleta",
+   "nivel": "sv_departamento",
+   "geo": "sv_departamentos.geojson",
+   "clave": "codigo",
+   "titulo": "Variación interanual de las remesas por departamento, enero–octubre 2026 vs. 2025",
+   "unidad": "%",
+   "valores": {
+    "01": 3.7,
+    "02": 1.5,
+    "03": 3.0,
+    "04": 2.3,
+    "05": 1.4,
+    "06": 3.0,
+    "07": 1.5,
+    "08": 4.5,
+    "09": 1.8,
+    "10": 3.6,
+    "11": 5.1,
+    "12": 3.2,
+    "13": 4.6,
+    "14": 4.1
+   },
+   "escala": "divergente",
+   "nota": "Mismo período del año anterior, consultado aparte en el portal del BCR.",
+   "abela": "Cambio con signo ubicado en el espacio → coroplético con escala divergente."
+  },
+  {
+   "tipo": "barras_h",
+   "x": "categoria",
+   "unidad": "millones de US$",
+   "titulo": "Origen de las remesas, enero–octubre 2026 (15 principales)",
+   "series": [
+    {
+     "nombre": "Remesas",
+     "puntos": [
+      [
+       "Estados Unidos de América",
+       7830.23
+      ],
+      [
+       "Efectivo o bolsillo",
+       327.23
+      ],
+      [
+       "Canadá",
+       71.23
+      ],
+      [
+       "España",
+       62.36
+      ],
+      [
+       "Billeteras digitales de criptomonedas",
+       57.13
+      ],
+      [
+       "Italia",
+       52.39
+      ],
+      [
+       "Recargas a teléfonos móviles",
+       12.78
+      ],
+      [
+       "México",
+       10.12
+      ],
+      [
+       "Australia",
+       7.18
+      ],
+      [
+       "Guatemala",
+       6.78
+      ],
+      [
+       "Panamá",
+       4.78
+      ],
+      [
+       "Reino Unido",
+       4.54
+      ],
+      [
+       "Honduras",
+       4.54
+      ],
+      [
+       "Costa Rica",
+       4.05
+      ],
+      [
+       "Bélgica",
+       2.98
+      ]
+     ]
+    }
+   ],
+   "nota": "El BCR lista junto a los países tres canales sin país: efectivo o bolsillo, billeteras de criptomonedas y recargas móviles. Con EE. UU. tan dominante, un mapa mundial no deja leer el resto.",
+   "abela": "Comparación entre categorías en un período → barras horizontales ordenadas."
+  }
+ ],
+ "fuentes_adicionales": [
+  "https://portalmacro.bcr.gob.sv/#/remesa/dashboard/portada",
+  "https://portalmacro-backend.bcr.gob.sv/api/v1/"
+ ]
+}
