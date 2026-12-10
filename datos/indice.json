@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T00:40:03-06:00",
+ "generado": "2026-12-10T08:49:45-06:00",
  "fuentes": [
   {
    "id": "bccr_tipo_cambio",
@@ -38,6 +38,15 @@
    "estado": "ok"
   },
   {
+   "id": "combustibles",
+   "archivo": "combustibles.json",
+   "titulo": "Precio de los combustibles al consumidor",
+   "tema": "precios",
+   "pais": "Costa Rica",
+   "rank": 12,
+   "estado": "ok"
+  },
+  {
    "id": "comercio_exterior",
    "archivo": "comercio_exterior.json",
    "titulo": "Exportaciones e importaciones de bienes de Costa Rica",
@@ -56,15 +65,6 @@
    "estado": "ok"
   },
   {
-   "id": "inec_indices_construccion",
-   "archivo": "inec_indices_construccion.json",
-   "titulo": "Índices de precios de la construcción",
-   "tema": "construccion",
-   "pais": "Costa Rica",
-   "rank": 13,
-   "estado": "sin_datos"
-  },
-  {
    "id": "pima_cenada",
    "archivo": "pima_cenada.json",
    "titulo": "Precios mayoristas de frutas y hortalizas en el CENADA",
@@ -72,15 +72,6 @@
    "pais": "Costa Rica",
    "rank": 5,
    "estado": "ok"
-  },
-  {
-   "id": "sicop_concursos",
-   "archivo": "sicop_concursos.json",
-   "titulo": "Concursos de compra pública publicados en SICOP",
-   "tema": "compras",
-   "pais": "Costa Rica",
-   "rank": 1,
-   "estado": "sin_datos"
   },
   {
    "id": "sugef_credito",
@@ -103,6 +94,13 @@
  ],
  "pendientes": [
   {
+   "rank": 1,
+   "pais": "Costa Rica",
+   "titulo": "Concursos de compra pública publicados en SICOP",
+   "institucion": "Ministerio de Hacienda — Sistema Integrado de Compras Públicas (SICOP)",
+   "motivo": "SICOP no permite por ahora la consulta automática de concursos."
+  },
+  {
    "rank": 7,
    "titulo": "Remates judiciales (inmuebles y vehículos)",
    "institucion": "Poder Judicial · Boletín Judicial",
@@ -119,6 +117,13 @@
    "titulo": "Estado de la red vial (Ruta 32, Ruta 27, cierres)",
    "institucion": "MOPT y CONAVI",
    "motivo": "Sólo comunicados y redes sociales; no hay un registro estructurado de cierres."
+  },
+  {
+   "rank": 13,
+   "pais": "Costa Rica",
+   "titulo": "Índices de precios de la construcción",
+   "institucion": "Instituto Nacional de Estadística y Censos (INEC)",
+   "motivo": "El sitio del INEC no permite descargas automáticas."
   },
   {
    "rank": 14,
